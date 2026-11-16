@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GROVES catalog",
+  "type": "object",
+  "required": ["categories", "tools"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "description": { "type": "string" },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "blurb"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "blurb": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "category", "tagline", "license", "language", "org", "url", "maturity"],
+        "properties": {
+          "name": { "type": "string" },
+          "category": { "type": "string" },
+          "tagline": { "type": "string" },
+          "license": { "type": "string" },
+          "language": { "type": "string" },
+          "org": { "type": "string" },
+          "url": { "type": "string", "format": "uri" },
+          "maturity": { "enum": ["established", "active", "emerging"] }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,393 @@
+{
+  "$schema": "./tools.schema.json",
+  "description": "GROVES — a curated, link-only catalog of trusted open-source nuclear engineering tools. This file is the source of truth; README.md is generated from it.",
+  "categories": [
+    {
+      "id": "transport",
+      "label": "Transport solvers",
+      "blurb": "Monte Carlo and deterministic neutron/photon transport — the engines that solve the Boltzmann equation for flux, power, and k-effective."
+    },
+    {
+      "id": "data",
+      "label": "Nuclear data & cross sections",
+      "blurb": "Turn evaluated ENDF files into the cross-section libraries a transport code can read, and read/sample/manipulate the data itself."
+    },
+    {
+      "id": "depletion",
+      "label": "Depletion & fuel cycle",
+      "blurb": "Isotopic burnup and activation over time, and simulation of material flow through a whole fuel cycle."
+    },
+    {
+      "id": "multiphysics",
+      "label": "Multiphysics frameworks",
+      "blurb": "Couple neutronics to heat transfer, fluids, and fuel mechanics — the frameworks behind modern advanced-reactor analysis."
+    },
+    {
+      "id": "thermal",
+      "label": "Thermal-hydraulics & CFD",
+      "blurb": "Compute the coolant flow and heat transfer that feed temperature and density back into the neutronics."
+    },
+    {
+      "id": "geometry",
+      "label": "Geometry, CAD & meshing",
+      "blurb": "Build models from CAD, mesh them, and run Monte Carlo transport directly on the resulting geometry."
+    },
+    {
+      "id": "viz",
+      "label": "Visualization & post-processing",
+      "blurb": "Inspect geometry, debug overlaps, and turn statepoints and mesh tallies into plots you can read."
+    },
+    {
+      "id": "tooling",
+      "label": "Deck I/O & Python tooling",
+      "blurb": "Read, edit, and generate input decks programmatically, and glue the rest of the ecosystem together."
+    },
+    {
+      "id": "uq",
+      "label": "Uncertainty, optimization & PRA",
+      "blurb": "Wrap any solver in sampling, sensitivity, calibration, optimization, and probabilistic risk analysis."
+    }
+  ],
+  "tools": [
+    {
+      "name": "OpenMC",
+      "category": "transport",
+      "tagline": "Flagship open-source continuous-energy Monte Carlo transport — CSG and CAD geometry, built-in depletion, HDF5 data.",
+      "license": "MIT",
+      "language": "C++ / Python",
+      "org": "OpenMC community (started at MIT)",
+      "url": "https://github.com/openmc-dev/openmc",
+      "maturity": "established"
+    },
+    {
+      "name": "SCONE",
+      "category": "transport",
+      "tagline": "Object-oriented Monte Carlo built to test and develop reactor-physics methods before they graduate to production codes.",
+      "license": "MIT",
+      "language": "Fortran",
+      "org": "Cambridge Nuclear Energy Group",
+      "url": "https://github.com/CambridgeNuclear/SCONE",
+      "maturity": "active"
+    },
+    {
+      "name": "MC/DC",
+      "category": "transport",
+      "tagline": "Python Monte Carlo accelerated by Numba — time-dependent and eigenvalue transport aimed at rapid methods R&D at HPC scale.",
+      "license": "BSD-3-Clause",
+      "language": "Python / Numba",
+      "org": "CEMeNT / CARRE",
+      "url": "https://github.com/mcdc-project/mcdc",
+      "maturity": "emerging"
+    },
+    {
+      "name": "OpenMOC",
+      "category": "transport",
+      "tagline": "Deterministic 2D method of characteristics for heterogeneous assembly and full-core flux and k-effective.",
+      "license": "MIT",
+      "language": "C++ / Python",
+      "org": "MIT CRPG",
+      "url": "https://github.com/mit-crpg/OpenMOC",
+      "maturity": "active"
+    },
+    {
+      "name": "DRAGON5 / DONJON5",
+      "category": "transport",
+      "tagline": "A 35-year lattice code (DRAGON: collision probability, MOC, SN) plus full-core diffusion (DONJON), scripted with CLE-2000.",
+      "license": "LGPL",
+      "language": "Fortran",
+      "org": "Polytechnique Montréal",
+      "url": "https://merlin.polymtl.ca/version5.htm",
+      "maturity": "established"
+    },
+    {
+      "name": "KOMODO",
+      "category": "transport",
+      "tagline": "Open nodal core simulator: static and transient multigroup diffusion with thermal-hydraulic feedback, rod ejection, boron search.",
+      "license": "MIT",
+      "language": "Fortran",
+      "org": "I. Kurniawan (ADPRES successor)",
+      "url": "https://github.com/imronuke/KOMODO",
+      "maturity": "active"
+    },
+    {
+      "name": "NJOY2016",
+      "category": "data",
+      "tagline": "The standard ENDF-to-ACE processing workhorse — resonance reconstruction, Doppler broadening, thermal scattering, ACE output.",
+      "license": "BSD-3-Clause",
+      "language": "Fortran",
+      "org": "Los Alamos National Laboratory",
+      "url": "https://github.com/njoy/NJOY2016",
+      "maturity": "established"
+    },
+    {
+      "name": "NJOY21",
+      "category": "data",
+      "tagline": "Modern component-based NJOY wrapping NJOY2016, with an input parser and the ENDFtk / ACEtk toolkits.",
+      "license": "BSD-3-Clause",
+      "language": "C++ / Python",
+      "org": "Los Alamos National Laboratory",
+      "url": "https://github.com/njoy/NJOY21",
+      "maturity": "active"
+    },
+    {
+      "name": "ENDFtk",
+      "category": "data",
+      "tagline": "Read, write, and manipulate every ENDF-6 format from Python or C++ — the base for building nuclear-data applications.",
+      "license": "BSD-3-Clause",
+      "language": "C++ / Python",
+      "org": "Los Alamos National Laboratory",
+      "url": "https://github.com/njoy/ENDFtk",
+      "maturity": "active"
+    },
+    {
+      "name": "FRENDY",
+      "category": "data",
+      "tagline": "JAEA's nuclear data processing system — ACE and multigroup libraries from ENDF with a simple input.",
+      "license": "BSD-2-Clause",
+      "language": "C++",
+      "org": "JAEA",
+      "url": "https://rpg.jaea.go.jp/main/en/program_frendy/",
+      "maturity": "active"
+    },
+    {
+      "name": "FUDGE",
+      "category": "data",
+      "tagline": "LLNL's GNDS toolkit — translate, view, modify, and process evaluated nuclear data in the modern GNDS format.",
+      "license": "BSD-3-Clause",
+      "language": "Python",
+      "org": "Lawrence Livermore National Laboratory",
+      "url": "https://github.com/LLNL/fudge",
+      "maturity": "active"
+    },
+    {
+      "name": "SANDY",
+      "category": "data",
+      "tagline": "Stochastic sampling of nuclear data and covariances — perturbed ENDF libraries for data uncertainty propagation.",
+      "license": "MIT",
+      "language": "Python",
+      "org": "L. Fiorito",
+      "url": "https://github.com/luca-fiorito-11/sandy",
+      "maturity": "active"
+    },
+    {
+      "name": "OpenMC depletion",
+      "category": "depletion",
+      "tagline": "Transport-coupled or standalone burnup built into OpenMC — CRAM Bateman solvers over your transport results.",
+      "license": "MIT",
+      "language": "Python",
+      "org": "OpenMC community",
+      "url": "https://docs.openmc.org/en/stable/usersguide/depletion.html",
+      "maturity": "active"
+    },
+    {
+      "name": "ONIX",
+      "category": "depletion",
+      "tagline": "Open isotopic depletion in Python — OpenMC-coupled or standalone, with a full reactor-physics package and no export restrictions.",
+      "license": "MIT",
+      "language": "Python",
+      "org": "ONIX project",
+      "url": "https://onix-documentation.readthedocs.io/",
+      "maturity": "emerging"
+    },
+    {
+      "name": "PyNE",
+      "category": "depletion",
+      "tagline": "The nuclear engineering toolkit — nuclide data, transmutation, material handling, and I/O for many standard codes.",
+      "license": "BSD-3-Clause",
+      "language": "Python / C++",
+      "org": "PyNE community",
+      "url": "https://github.com/pyne/pyne",
+      "maturity": "established"
+    },
+    {
+      "name": "Cyclus",
+      "category": "depletion",
+      "tagline": "Agent-based nuclear fuel cycle simulator — model material flow through facilities with pluggable archetypes (Cycamore).",
+      "license": "BSD-3-Clause",
+      "language": "C++ / Python",
+      "org": "University of Wisconsin-Madison",
+      "url": "https://github.com/cyclus/cyclus",
+      "maturity": "active"
+    },
+    {
+      "name": "MOOSE",
+      "category": "multiphysics",
+      "tagline": "INL's finite-element multiphysics framework — the backbone under Griffin, BISON, Pronghorn, Sockeye, and many reactor apps.",
+      "license": "LGPL-2.1",
+      "language": "C++",
+      "org": "Idaho National Laboratory",
+      "url": "https://github.com/idaholab/moose",
+      "maturity": "established"
+    },
+    {
+      "name": "Cardinal",
+      "category": "multiphysics",
+      "tagline": "Wraps the NekRS CFD code and the OpenMC transport code inside MOOSE for geometry-agnostic high-fidelity coupling.",
+      "license": "Open source",
+      "language": "C++",
+      "org": "NEAMS / ANL",
+      "url": "https://github.com/neams-th-coe/cardinal",
+      "maturity": "active"
+    },
+    {
+      "name": "GeN-Foam",
+      "category": "multiphysics",
+      "tagline": "OpenFOAM-based reactor safety multiphysics — point kinetics/diffusion/SP3/SN neutronics with one- and two-phase TH and thermomechanics.",
+      "license": "GPL",
+      "language": "C++",
+      "org": "foamForNuclear (EPFL)",
+      "url": "https://gitlab.com/foamForNuclear",
+      "maturity": "active"
+    },
+    {
+      "name": "Nek5000 / NekRS",
+      "category": "thermal",
+      "tagline": "Spectral-element CFD for conjugate heat transfer and turbulence; NekRS is the GPU-oriented successor, both built for HPC.",
+      "license": "BSD-3-Clause",
+      "language": "Fortran / C++",
+      "org": "Argonne National Laboratory",
+      "url": "https://github.com/Nek5000/nekRS",
+      "maturity": "established"
+    },
+    {
+      "name": "OpenFOAM",
+      "category": "thermal",
+      "tagline": "General finite-volume CFD with an extensible solver API — the basis for many custom nuclear thermal-hydraulics solvers.",
+      "license": "GPL",
+      "language": "C++",
+      "org": "OpenFOAM Foundation / ESI",
+      "url": "https://www.openfoam.com/",
+      "maturity": "established"
+    },
+    {
+      "name": "code_saturne",
+      "category": "thermal",
+      "tagline": "EDF's general-purpose CFD code — single- and multiphase flow with heat transfer at industrial scale.",
+      "license": "GPL",
+      "language": "C / Fortran / Python",
+      "org": "EDF",
+      "url": "https://www.code-saturne.org/",
+      "maturity": "established"
+    },
+    {
+      "name": "TrioCFD / TRUST",
+      "category": "thermal",
+      "tagline": "CEA's massively parallel, object-oriented fluid-mechanics and thermal-hydraulics platform (TRUST) and its CFD application (TrioCFD).",
+      "license": "BSD",
+      "language": "C++",
+      "org": "CEA",
+      "url": "https://sourceforge.net/projects/trust-platform/",
+      "maturity": "active"
+    },
+    {
+      "name": "DAGMC",
+      "category": "geometry",
+      "tagline": "Run Monte Carlo transport directly on CAD models — integrated with OpenMC, MCNP, Geant4, FLUKA, and more.",
+      "license": "Open source",
+      "language": "C++ / Python",
+      "org": "Svalinn (UW-Madison)",
+      "url": "https://github.com/svalinn/DAGMC",
+      "maturity": "established"
+    },
+    {
+      "name": "Gmsh",
+      "category": "geometry",
+      "tagline": "Three-dimensional finite-element mesh generator with a built-in CAD engine and scripting — the meshing backbone of many workflows.",
+      "license": "GPL",
+      "language": "C++",
+      "org": "C. Geuzaine & J.-F. Remacle",
+      "url": "https://gmsh.info/",
+      "maturity": "established"
+    },
+    {
+      "name": "Paramak",
+      "category": "geometry",
+      "tagline": "Parametric 3D CAD and neutronics models of fusion reactors — produces CadQuery objects ready to convert to DAGMC.",
+      "license": "MIT",
+      "language": "Python",
+      "org": "fusion-energy",
+      "url": "https://github.com/fusion-energy/paramak",
+      "maturity": "active"
+    },
+    {
+      "name": "cad_to_dagmc",
+      "category": "geometry",
+      "tagline": "Convert STEP files or CadQuery assemblies into DAGMC h5m, VTK, and Gmsh meshes ready for neutronics.",
+      "license": "MIT",
+      "language": "Python",
+      "org": "fusion-energy",
+      "url": "https://github.com/fusion-energy/cad_to_dagmc",
+      "maturity": "active"
+    },
+    {
+      "name": "Stellarmesh",
+      "category": "geometry",
+      "tagline": "Meshing library for nuclear workflows — import CAD/STEP/BREP, mesh with Gmsh or OpenCASCADE, and write DAGMC geometry.",
+      "license": "MIT",
+      "language": "Python",
+      "org": "Thea Energy",
+      "url": "https://github.com/Thea-Energy/stellarmesh",
+      "maturity": "emerging"
+    },
+    {
+      "name": "OpenMC Plotter",
+      "category": "viz",
+      "tagline": "Graphical geometry and tally explorer for OpenMC — slice plots, overlap debugging, DAGMC view, and source-site plotting.",
+      "license": "MIT",
+      "language": "Python",
+      "org": "OpenMC community",
+      "url": "https://github.com/openmc-dev/plotter",
+      "maturity": "active"
+    },
+    {
+      "name": "ParaView",
+      "category": "viz",
+      "tagline": "VTK-based scientific visualization — opens the VTK/mesh output of OpenMC, DAGMC, MOOSE, and the CFD codes.",
+      "license": "BSD-3-Clause",
+      "language": "C++",
+      "org": "Kitware & national labs",
+      "url": "https://www.paraview.org/",
+      "maturity": "established"
+    },
+    {
+      "name": "MontePy",
+      "category": "tooling",
+      "tagline": "User-friendly Python library to read, edit, and write MCNP input files with an object model for cells, surfaces, and materials.",
+      "license": "Open source",
+      "language": "Python",
+      "org": "Idaho National Laboratory",
+      "url": "https://github.com/idaholab/montepy",
+      "maturity": "active"
+    },
+    {
+      "name": "numjuggler",
+      "category": "tooling",
+      "tagline": "Command-line utility to renumber and transform cells, surfaces, materials, and universes in MCNP decks.",
+      "license": "Open source",
+      "language": "Python",
+      "org": "A. Travleev",
+      "url": "https://github.com/travleev/numjuggler",
+      "maturity": "active"
+    },
+    {
+      "name": "Dakota",
+      "category": "uq",
+      "tagline": "Sandia's optimization and UQ toolkit — sampling, reliability, sensitivity, calibration, and design exploration around any solver.",
+      "license": "LGPL",
+      "language": "C++",
+      "org": "Sandia National Laboratories",
+      "url": "https://github.com/snl-dakota/dakota",
+      "maturity": "established"
+    },
+    {
+      "name": "RAVEN",
+      "category": "uq",
+      "tagline": "INL's risk-analysis framework — UQ, regression, probabilistic risk assessment, data analysis, and model optimization.",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "org": "Idaho National Laboratory",
+      "url": "https://github.com/idaholab/raven",
+      "maturity": "active"
+    }
+  ]
+}

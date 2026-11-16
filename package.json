@@ -1,0 +1,16 @@
+{
+  "name": "groves-catalog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GROVES — a curated, link-only catalog of trusted open-source nuclear engineering tools.",
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate-readme.mjs",
+    "scan": "node scripts/scan-github.mjs"
+  },
+  "license": "CC0-1.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/caalh/groves.git"
+  }
+}
