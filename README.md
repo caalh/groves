@@ -44,7 +44,7 @@ _Monte Carlo and deterministic neutron/photon transport — the engines that sol
 
 | Tool | What it does | License | Language | Maintainer |
 | --- | --- | --- | --- | --- |
-| [Celeritas](https://github.com/celeritas-project/celeritas) | GPU-accelerated Monte Carlo radiation transport for detector and shielding simulation, built to interoperate with Geant4. | Open source | C++ / CUDA | Celeritas project (DOE labs) |
+| [Celeritas](https://github.com/celeritas-project/celeritas) | GPU-accelerated Monte Carlo radiation transport for detector and shielding simulation, built to interoperate with Geant4. | Apache-2.0 OR MIT | C++ / CUDA | Celeritas project (DOE labs) |
 | [DRAGON5 / DONJON5](https://merlin.polymtl.ca/version5.htm) | A 35-year lattice code (DRAGON: collision probability, MOC, SN) plus full-core diffusion (DONJON), scripted with CLE-2000. | LGPL | Fortran | Polytechnique Montréal |
 | [KOMODO](https://github.com/imronuke/KOMODO) | Open nodal core simulator: static and transient multigroup diffusion with thermal-hydraulic feedback, rod ejection, boron search. | MIT | Fortran | I. Kurniawan (ADPRES successor) |
 | [MC/DC](https://github.com/mcdc-project/mcdc) | Python Monte Carlo accelerated by Numba — time-dependent and eigenvalue transport aimed at rapid methods R&D at HPC scale. | BSD-3-Clause | Python / Numba | CEMeNT / CARRE |
@@ -72,7 +72,7 @@ _Isotopic burnup and activation over time, and simulation of material flow throu
 
 | Tool | What it does | License | Language | Maintainer |
 | --- | --- | --- | --- | --- |
-| [ADDER](https://github.com/anl-rtr/adder) | Advanced Dimensional Depletion for Engineering of Reactors — wraps a transport solver with depletion and reactivity-control modeling. | Open source | Python | Argonne National Laboratory |
+| [ADDER](https://github.com/anl-rtr/adder) | Advanced Dimensional Depletion for Engineering of Reactors — wraps a transport solver with depletion and reactivity-control modeling. | MIT | Python | Argonne National Laboratory |
 | [Cyclus](https://github.com/cyclus/cyclus) | Agent-based nuclear fuel cycle simulator — model material flow through facilities with pluggable archetypes (Cycamore). | BSD-3-Clause | C++ / Python | University of Wisconsin-Madison |
 | [ONIX](https://onix-documentation.readthedocs.io/) | Open isotopic depletion in Python — OpenMC-coupled or standalone, with a full reactor-physics package and no export restrictions. | MIT | Python | ONIX project |
 | [OpenMC depletion](https://docs.openmc.org/en/stable/usersguide/depletion.html) | Transport-coupled or standalone burnup built into OpenMC — CRAM Bateman solvers over your transport results. | MIT | Python | OpenMC community |
