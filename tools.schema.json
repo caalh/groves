@@ -32,7 +32,8 @@
           "language": { "type": "string" },
           "org": { "type": "string" },
           "url": { "type": "string", "format": "uri" },
-          "maturity": { "enum": ["established", "active", "emerging"] }
+          "maturity": { "enum": ["established", "active", "emerging"] },
+          "preview": { "type": "string", "format": "uri" }
         },
         "additionalProperties": false
       }

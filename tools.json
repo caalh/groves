@@ -110,6 +110,16 @@
       "maturity": "active"
     },
     {
+      "name": "Celeritas",
+      "category": "transport",
+      "tagline": "GPU-accelerated Monte Carlo radiation transport for detector and shielding simulation, built to interoperate with Geant4.",
+      "license": "Open source",
+      "language": "C++ / CUDA",
+      "org": "Celeritas project (DOE labs)",
+      "url": "https://github.com/celeritas-project/celeritas",
+      "maturity": "active"
+    },
+    {
       "name": "NJOY2016",
       "category": "data",
       "tagline": "The standard ENDF-to-ACE processing workhorse — resonance reconstruction, Doppler broadening, thermal scattering, ACE output.",
@@ -170,6 +180,16 @@
       "maturity": "active"
     },
     {
+      "name": "NCrystal",
+      "category": "data",
+      "tagline": "Thermal-neutron transport in crystals, mesophases, and nanomaterials — Bragg and inelastic scattering, with hooks into OpenMC, Geant4, and McStas.",
+      "license": "Apache-2.0",
+      "language": "C++ / Python",
+      "org": "NCrystal developers (ESS)",
+      "url": "https://github.com/mctools/ncrystal",
+      "maturity": "established"
+    },
+    {
       "name": "OpenMC depletion",
       "category": "depletion",
       "tagline": "Transport-coupled or standalone burnup built into OpenMC — CRAM Bateman solvers over your transport results.",
@@ -210,6 +230,26 @@
       "maturity": "active"
     },
     {
+      "name": "ADDER",
+      "category": "depletion",
+      "tagline": "Advanced Dimensional Depletion for Engineering of Reactors — wraps a transport solver with depletion and reactivity-control modeling.",
+      "license": "Open source",
+      "language": "Python",
+      "org": "Argonne National Laboratory",
+      "url": "https://github.com/anl-rtr/adder",
+      "maturity": "active"
+    },
+    {
+      "name": "radioactivedecay",
+      "category": "depletion",
+      "tagline": "Radioactive decay calculations in Python — 1252 nuclides, decay chains, branching, and activities from ICRP-107 and other datasets.",
+      "license": "MIT",
+      "language": "Python",
+      "org": "radioactivedecay developers",
+      "url": "https://github.com/radioactivedecay/radioactivedecay",
+      "maturity": "active"
+    },
+    {
       "name": "MOOSE",
       "category": "multiphysics",
       "tagline": "INL's finite-element multiphysics framework — the backbone under Griffin, BISON, Pronghorn, Sockeye, and many reactor apps.",
@@ -238,6 +278,16 @@
       "org": "foamForNuclear (EPFL)",
       "url": "https://gitlab.com/foamForNuclear",
       "maturity": "active"
+    },
+    {
+      "name": "ARMI",
+      "category": "multiphysics",
+      "tagline": "Reactor analysis automation framework — orchestrates geometry, depletion, and plugin physics (including OpenMC) across a shared core model.",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "org": "TerraPower",
+      "url": "https://github.com/terrapower/armi",
+      "maturity": "established"
     },
     {
       "name": "Nek5000 / NekRS",
@@ -330,6 +380,16 @@
       "maturity": "emerging"
     },
     {
+      "name": "GEOUNED",
+      "category": "geometry",
+      "tagline": "Convert CAD to CSG and CSG to CAD for MCNP, OpenMC, Serpent, and PHITS — closing the gap between CAD models and Monte Carlo geometry.",
+      "license": "EUPL-1.2",
+      "language": "Python",
+      "org": "GEOUNED project (F4E)",
+      "url": "https://github.com/GEOUNED-org/GEOUNED",
+      "maturity": "active"
+    },
+    {
       "name": "OpenMC Plotter",
       "category": "viz",
       "tagline": "Graphical geometry and tally explorer for OpenMC — slice plots, overlap debugging, DAGMC view, and source-site plotting.",
@@ -350,6 +410,16 @@
       "maturity": "established"
     },
     {
+      "name": "serpent-tools",
+      "category": "viz",
+      "tagline": "Python parsers for Serpent output — depletion, detectors, group constants, and history files as tidy NumPy-backed objects.",
+      "license": "MIT",
+      "language": "Python",
+      "org": "serpent-tools team (Georgia Tech)",
+      "url": "https://github.com/CORE-GATECH-GROUP/serpent-tools",
+      "maturity": "active"
+    },
+    {
       "name": "MontePy",
       "category": "tooling",
       "tagline": "User-friendly Python library to read, edit, and write MCNP input files with an object model for cells, surfaces, and materials.",
@@ -367,6 +437,26 @@
       "language": "Python",
       "org": "A. Travleev",
       "url": "https://github.com/travleev/numjuggler",
+      "maturity": "active"
+    },
+    {
+      "name": "openmc_mcnp_adapter",
+      "category": "tooling",
+      "tagline": "Convert MCNP input files into OpenMC classes and XML — surfaces, cells, materials, and lattices in a single pass.",
+      "license": "MIT",
+      "language": "Python",
+      "org": "OpenMC community",
+      "url": "https://github.com/openmc-dev/openmc_mcnp_adapter",
+      "maturity": "active"
+    },
+    {
+      "name": "WATTS",
+      "category": "tooling",
+      "tagline": "Workflow and Template Toolkit for Simulation — parameterize inputs and couple MOOSE, OpenMC, Serpent, and more from one Python script.",
+      "license": "MIT",
+      "language": "Python",
+      "org": "Argonne National Laboratory",
+      "url": "https://github.com/watts-dev/watts",
       "maturity": "active"
     },
     {
