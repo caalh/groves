@@ -5,6 +5,8 @@
   "description": "GROVES — a curated, link-only catalog of trusted open-source nuclear engineering tools.",
   "type": "module",
   "scripts": {
+    "sync:claude-rules": "node scripts/sync-claude-rules.mjs",
+    "verify:claude-rules": "node scripts/sync-claude-rules.mjs --check",
     "generate": "node scripts/generate-readme.mjs",
     "scan": "node scripts/scan-github.mjs"
   },

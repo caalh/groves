@@ -1,0 +1,16 @@
+---
+description: Repo map — the GROVES catalog; tools.json feeds the README, the extension, and reactormc.net
+alwaysApply: true
+---
+
+# Where this repo sits
+
+This is the GROVES catalog. `tools.json` is the only place a tool is added or edited.
+After editing it: `npm run generate` (README), commit, and push. Then:
+- the GROVES extension's bundled snapshot: `npm run sync:catalog` in its folder;
+- reactormc.net's `/groves` page: `npm run sync:groves-catalog` in the site repo.
+Never invent a license, DOI, or benchmark: read the project's own LICENSE or COPYRIGHT file, or leave the field as the project states it.
+
+Before calling a change done, run the drift check (the maintainers run it from their checkout of the site repo); it must pass with `--strict` before a release.
+
+After editing any `.cursor/rules/*.mdc` here, run `node scripts/sync-claude-rules.mjs` so Claude Code sees the change (Cursor reads the `.mdc` directly; Claude Code reads the copy in `.claude/rules/`).
